@@ -1,0 +1,56 @@
+name: Weekly BiasharaPOS Post
+
+# Runs every Monday at 06:00 UTC (09:00 EAT, Tanzania). Adjust as needed.
+# You can also trigger it manually from the Actions tab (workflow_dispatch).
+on:
+  schedule:
+    - cron: "0 6 * * 1"
+  workflow_dispatch:
+
+jobs:
+  generate-and-send:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install dependencies
+        run: |
+          pip install -r requirements.txt
+          python -m playwright install --with-deps chromium
+
+      - name: Install Plus Jakarta Sans font
+        run: |
+          mkdir -p ~/.fonts
+          base="https://github.com/tokotype/PlusJakartaSans/raw/master/fonts/ttf"
+          for w in Regular Medium SemiBold Bold ExtraBold BoldItalic ExtraBoldItalic; do
+            curl -sL "$base/PlusJakartaSans-$w.ttf" -o ~/.fonts/PlusJakartaSans-$w.ttf
+          done
+          fc-cache -f ~/.fonts
+
+      - name: Generate post and send for approval
+        env:
+          WHATSAPP_TOKEN: ${{ secrets.WHATSAPP_TOKEN }}
+          WHATSAPP_PHONE_ID: ${{ secrets.WHATSAPP_PHONE_ID }}
+          APPROVER_PHONE: ${{ secrets.APPROVER_PHONE }}
+        run: |
+          cd agent && python run_weekly.py
+
+      - name: Upload rendered image as artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: weekly-post
+          path: out/*.png
+
+      - name: Commit pending record
+        run: |
+          git config user.name "biashara-agent"
+          git config user.email "bot@biashara-pos.com"
+          git add pending.json out/ || true
+          git commit -m "Weekly post generated $(date +%F)" || echo "nothing to commit"
+          git push || echo "push skipped"

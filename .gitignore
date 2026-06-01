@@ -1,0 +1,13 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Secrets — never commit
+.env
+*.token
+
+# Generated output (the workflow commits these; remove this line if you prefer to keep them out of git)
+# out/
+# pending.json

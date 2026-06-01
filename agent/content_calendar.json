@@ -1,0 +1,47 @@
+{
+  "_comment": "Weekly content calendar. The agent picks the next theme in rotation each week based on the ISO week number, so posts never repeat back-to-back. Add/edit themes freely.",
+  "rotation": [
+    "profit",
+    "restaurant",
+    "payments",
+    "flat",
+    "offline",
+    "tra",
+    "industries",
+    "free"
+  ],
+  "themes": {
+    "profit": {
+      "template": "profit",
+      "caption": "💚 Do you actually know your profit after every sale?\n\nBiasharaPOS shows your real net profit — after COGS, expenses & VAT — the moment a sale is made. No spreadsheets. No surprises.\n\n✅ TRA-compliant\n✅ Works offline\n✅ From TZS 35,000/mo\n\nBiashara zako, mfumo mmoja 🇹🇿\n👉 biashara-pos.com\n\n#BiasharaPOS #Tanzania #SME #Duka #POS"
+    },
+    "flat": {
+      "template": "flat",
+      "caption": "💰 Competitors charge 3.5% per sale. We don't.\n\nAt TZS 5M monthly sales, that's TZS 140,000 saved every month. One flat fee, no surprises.\n\n🟢 Pro: TZS 35,000/mo\n\nKaa na pesa zako 💪🇹🇿\nbiashara-pos.com\n\n#BiasharaPOS #Retail #Tanzania #Biashara"
+    },
+    "tra": {
+      "template": "tra",
+      "caption": "🧾 TRA compliance, built in from day one.\n\nEvery sale auto-issues a VFD fiscal receipt (RCTVNUM).\n\n✅ VFD integrated\n✅ One-click TRA audit PDF\n✅ NF525 receipt chain\n\nSell with confidence. Stay compliant 🇹🇿\nbiashara-pos.com\n\n#TRA #Tanzania #Biashara #Compliance #POS"
+    },
+    "free": {
+      "template": "free",
+      "caption": "🚀 Start selling smarter — for FREE.\n\nNo card required. No hardware needed. Works on any phone.\n\nAnza leo bila malipo 🇹🇿\n👉 biashara-pos.com\n\n#BiasharaPOS #Free #Tanzania #StartUp #Duka"
+    },
+    "industries": {
+      "template": "industries",
+      "caption": "🏪 One POS. Five industries.\n\n👗 Clothing — sizes, colors & variants\n🛒 Retail — barcodes & bulk import\n🍽 Restaurant — tables & kitchen tickets\n🏥 Hospital — patient billing\n💊 Pharmacy — expiry & batch tracking\n\nKila biashara, mfumo mmoja 🇹🇿\nbiashara-pos.com\n\n#BiasharaPOS #Tanzania #Retail #Pharmacy"
+    },
+    "restaurant": {
+      "template": "restaurant",
+      "caption": "🍽 Run your whole restaurant from one POS.\n\n📱 QR code menu — guests scan & order from the table\n👨‍🍳 Kitchen Display (KDS) — orders fire straight to the kitchen\n📅 Online reservations — manage your floor in real time\n🍽 Tables, split bills & M-Pesa\n\nMgahawa wako, mfumo mmoja 🇹🇿\n👉 biashara-pos.com\n\n#BiasharaPOS #RestaurantTZ #Tanzania #Mgahawa #POS"
+    },
+    "offline": {
+      "template": "offline",
+      "caption": "📴 Internet down? Keep selling.\n\nBiasharaPOS works fully offline — sales queue on your device and auto-sync the moment you reconnect. Nothing lost, ever.\n\nUza bila intaneti, mauzo yako salama 🇹🇿\n👉 biashara-pos.com\n\n#BiasharaPOS #OfflinePOS #Tanzania #Duka #SME"
+    },
+    "payments": {
+      "template": "payments",
+      "caption": "💳 Accept every way your customers pay — all in one checkout.\n\nM-Pesa, Mixx by Yas, Airtel Money, Visa, Mastercard & cash. Every payment auto-recorded & reconciled in your dashboard. No more guessing at day's end.\n\nLipa kwa njia yoyote 🇹🇿\n👉 biashara-pos.com\n\n#BiasharaPOS #MPesa #MixxByYas #AirtelMoney #Tanzania #Malipo #POS"
+    }
+  }
+}
